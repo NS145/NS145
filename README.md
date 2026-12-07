@@ -7,17 +7,13 @@ Passionate about building scalable backend applications, solving Data Structures
 
 🎓 Computer Science Student
 
-💻 Interested in **Backend Engineering, and System Design**
+💻 Interested in **Backend Engineering, and Machine Learning**
 
 🌱 Currently learning **Design Patterns, and System Design**
 
-🧩 Regularly solving **Data Structures & Algorithms** on LeetCode
-
 🚀 Building real-world backend projects
 
-📚 Exploring scalable application development, clean architecture, and REST APIs
-
-🎯 Aspiring Software Development Engineer (SDE)
+📚 Exploring scalable application development and clean architecture
 
 ---
 
